@@ -24,4 +24,6 @@
 
 [Registros alternativos para docker:](https://github.com/linux8a/Docker-Cuba/wiki/Registros-alternativos-para-docker)
 
+[Instalar Docker](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker)
+
 * Pendiente.....
