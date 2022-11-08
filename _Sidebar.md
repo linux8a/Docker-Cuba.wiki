@@ -20,6 +20,6 @@
 
 [Importar imagenes desconectado de internet (offline)](https://github.com/linux8a/Docker-Cuba/wiki/Importar-imagenes-desconectado-de-internet-(offline))
 
-[ara hacer que docker escuche desde una ip declarada](https://github.com/linux8a/Docker-Cuba/wiki/Para-hacer-que-docker-escuche-desde-una-ip-declarada)
+[Para hacer que docker escuche desde una ip declarada](https://github.com/linux8a/Docker-Cuba/wiki/Para-hacer-que-docker-escuche-desde-una-ip-declarada)
 
 [Registros alternativos para docker:](https://github.com/linux8a/Docker-Cuba/wiki/Registros-alternativos-para-docker)
