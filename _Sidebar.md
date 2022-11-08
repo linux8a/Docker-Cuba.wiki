@@ -26,6 +26,6 @@
 
 [Instalar Docker](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker)
 
-[Instalar docker-machine](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker-machine.md)
+[Instalar docker-machine](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker-machine)
 
 * Pendiente.....
