@@ -53,4 +53,5 @@ Ir a C:\Users\USUARIOWIN2\.docker y editar el daemon.json, poner esto:
 ```
 
 Nota: 
- -En linux: Editar el fichero /etc/docker/daemon.json , luego reiniciar el servicio de docker.
+ * En linux: Editar el fichero `/etc/docker/daemon.json` , luego reiniciar el servicio de docker. 
+`service docker restart` o `systemctl daemon-reload && systemctl restart docker`
