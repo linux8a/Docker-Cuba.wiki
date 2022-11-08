@@ -23,3 +23,5 @@
 [Para hacer que docker escuche desde una ip declarada](https://github.com/linux8a/Docker-Cuba/wiki/Para-hacer-que-docker-escuche-desde-una-ip-declarada)
 
 [Registros alternativos para docker:](https://github.com/linux8a/Docker-Cuba/wiki/Registros-alternativos-para-docker)
+
+* Pendiente....
