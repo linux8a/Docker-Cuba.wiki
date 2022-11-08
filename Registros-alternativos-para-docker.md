@@ -1,5 +1,15 @@
 ## Registros alternativos para docker:
 
+**Nota:** *No tiene porque agregar a su daemon.json el registro que desee usar. Solo debe ejecutar* `docker pull registro/la_imagen_a_descargar`
+
+* Ejemplo:
+
+```
+docker pull docker.uclv.cu/alpine
+```
+
+
+
 Registros alternativos para docker:
 
 Editar ```/etc/docker/daemon.json```
