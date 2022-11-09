@@ -28,4 +28,16 @@
 
 [Instalar docker-machine](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker-machine)
 
+[Instalar paquetes en tu pc desde proxy](https://github.com/linux8a/Docker-Cuba/wiki/instalar_repo_desde_proxy)
+
+[Instalar docker-compose](https://github.com/linux8a/Docker-Cuba/wiki/install_docker-compose)
+
+[Interactuar como root dentro de un contenedor](https://github.com/linux8a/Docker-Cuba/wiki/interactuar_contenedor_como_root)
+
+[](https://github.com/linux8a/Docker-Cuba/wiki/)
+
+[](https://github.com/linux8a/Docker-Cuba/wiki/)
+
+[](https://github.com/linux8a/Docker-Cuba/wiki/)
+
 * Pendiente.....
