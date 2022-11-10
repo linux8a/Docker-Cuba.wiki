@@ -77,13 +77,13 @@
 
 [Ansible](https://github.com/linux8a/Docker-Cuba/wiki/ansible)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Estructura en Ansible](https://github.com/linux8a/Docker-Cuba/wiki/estructura_ansible)
 
-[Terraform](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Terraform](https://github.com/linux8a/Docker-Cuba/wiki/terraform)
+
+[Lista de actiones en Github](https://github.com/linux8a/Docker-Cuba/wiki/awesome-actions)
 
 </details>
-
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
