@@ -1,5 +1,9 @@
 [Inicio](https://github.com/linux8a/Docker-Cuba/wiki)
 
+---
+Docker
+---
+
 [Buenas practicas para crear sus Dockerfile](https://github.com/linux8a/Docker-Cuba/wiki/Buenas-practicas-para-crear-sus-Dockerfile)
 
 [Cambiar la Subnet que usa Docker por defecto](https://github.com/linux8a/Docker-Cuba/wiki/Cambiar-la-Subnet-que-usa-Docker-por-defecto)
@@ -48,20 +52,25 @@
 
 ----
 ### Cheat sheet
+---
 
 [Docker (Cheat sheet)](https://github.com/linux8a/Docker-Cuba/wiki/docker_cheat_sheet)
 
-[Docker-compose ](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Docker-compose (Cheat sheet) ](https://github.com/linux8a/Docker-Cuba/wiki/docker-compose_cheat_cheet)
+
+[Kubectl (Cheat sheet)](https://github.com/linux8a/Docker-Cuba/wiki/kubectl_cheat_sheet)
+
+[Kubectl Command](https://github.com/linux8a/Docker-Cuba/wiki/kubectl_command)
+
+---
+Notas DevOps
+---
+
+[Ansible](https://github.com/linux8a/Docker-Cuba/wiki/ansible)
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
-
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
-
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
-
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Terraform](https://github.com/linux8a/Docker-Cuba/wiki/)
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
