@@ -1,9 +1,8 @@
 [Inicio](https://github.com/linux8a/Docker-Cuba/wiki)
 
 ---
-Docker
----
-
+<details>
+<summary>Docker</summary>
 [Buenas practicas para crear sus Dockerfile](https://github.com/linux8a/Docker-Cuba/wiki/Buenas-practicas-para-crear-sus-Dockerfile)
 
 [Cambiar la Subnet que usa Docker por defecto](https://github.com/linux8a/Docker-Cuba/wiki/Cambiar-la-Subnet-que-usa-Docker-por-defecto)
@@ -49,10 +48,13 @@ Docker
 [Restringir recursos (CPU, RAM)](https://github.com/linux8a/Docker-Cuba/wiki/restringir_recursos)
 
 [Uso de profiles en docker-compose](https://github.com/linux8a/Docker-Cuba/wiki/profiles_docker-compose)
+</details>
 
 ----
-### Cheat sheet
----
+
+<details>
+<summary>Cheat Sheet</summary>
+  </br>
 
 [Docker (Cheat sheet)](https://github.com/linux8a/Docker-Cuba/wiki/docker_cheat_sheet)
 
@@ -62,15 +64,23 @@ Docker
 
 [Kubectl Command](https://github.com/linux8a/Docker-Cuba/wiki/kubectl_command)
 
+
+</details>
+
+
+
 ---
-Notas DevOps
----
+
+<details>
+<summary>Notas DevOps></summary>
 
 [Ansible](https://github.com/linux8a/Docker-Cuba/wiki/ansible)
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
 [Terraform](https://github.com/linux8a/Docker-Cuba/wiki/)
+
+</details>
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
