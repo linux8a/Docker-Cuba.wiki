@@ -34,7 +34,7 @@
 
 [Interactuar como root dentro de un contenedor](https://github.com/linux8a/Docker-Cuba/wiki/interactuar_contenedor_como_root)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Lista de mirror alternativos](https://github.com/linux8a/Docker-Cuba/wiki/lista_mirror)
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
