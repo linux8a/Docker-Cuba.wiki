@@ -2,7 +2,7 @@
 
 ¿Cómo usar el cliente?
 
-Descárgalo para tu distribución desde  https://github.com/jadolg/DockerImageSave/releases  o desde snap https://snapcraft.io/docker-image-save
+Descárgalo para tu distribución desde <a href="https://github.com/jadolg/DockerImageSave/releases" title="Title">Github de Jadolg</a>  o desde <a href="https://snapcraft.io/docker-image-save" title="Title">Snap</a>.
 
 ```snap install docker-image-save```
 

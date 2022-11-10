@@ -22,7 +22,7 @@ sudo apt install \
 
 Añadir la llave GPG publica al almacén de llaves de APT
 
-- Desde el Repositorio Oficial de Docker
+## Desde el Repositorio Oficial de Docker
 
 **Nota:** *Si estas en Cuba y deseas usar la llave GPG del Repositorio Oficial de Docker, obligatoriamente debes usar un VPN, dado que no es accesible directamente desde nuestro país.*
 
@@ -38,7 +38,7 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 curl -x ip:puerto -fsSL https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu/gpg | sudo apt-key add -
 ```
 
-**Nota:** *Si estas detrás de un proxy que necesite autenticación agrégale estos parametros.*
+**Nota:** *Si estas detrás de un proxy que necesite autenticación agrégale estos parámetros.*
 
 ```
   curl -x ip:puerto -U usuario:contraseña

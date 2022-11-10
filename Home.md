@@ -1,9 +1,9 @@
 # Acerca de esta wiki
 
-Bienvenidos a la wiki complementaria.!
+Bienvenidos a nuestra wiki.!
 
 
-Esta recopilación de notas y repositorio comenzó como hobby durante la pandemia de Covid-19. El objetivo fue impulsar el uso de docker y docker-compose con los miembros de la comunidad Docker de cuba en Telegram (https://t.me/dockercuba).
+Esta recopilación de notas y repositorio comenzó como hobby durante la pandemia de Covid-19. El objetivo fue impulsar el uso de docker y docker-compose con los miembros de la comunidad  <a href="https://t.me/dockercuba" title="Title">Docker de cuba</a> en Telegram.
 
 Ud es responsable de implementar las buenas practicas acordes a los estándares actuales. 
 

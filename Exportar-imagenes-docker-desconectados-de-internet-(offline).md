@@ -9,9 +9,7 @@ docker save busybox > busybox.tar.gz
 
 Exportar un lote de imagenes en archivos diferentes:
 
-Te recomiendo este script para hacerlo:
-
-Script: https://raw.githubusercontent.com/linux8a/Docker-Cuba/master/tools/SaveAllimagesDocker_in_Separate_archives.sh
+Te recomiendo este script para hacerlo: <a href="https://raw.githubusercontent.com/linux8a/Docker-Cuba/master/tools/SaveAllimagesDocker_in_Separate_archives.sh" title="Title">Saveallimages</a>.
 
 Este es el codigo
 

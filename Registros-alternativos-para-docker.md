@@ -46,7 +46,7 @@ Si deseas usar el registry hosteado en la Universidad de las villas (uclv) podr�
 Si deseas optimizar las descargas en paralelo podrías agregar esta linea en el ```daemon.json``` y ajustarlo a tu conexión.
 
 ```
-        "max-concurrent-downloads": 2,
+        "max-concurrent-downloads": 1,
 ```
 
  En windows:

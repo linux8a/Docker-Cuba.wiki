@@ -10,9 +10,8 @@ Tienes dos opciones.
 
 https://docker-docs.uclv.cu/
 
-2. Usar el stack para desplegarlo en tu red o pc. Puedes usar el  el docker-compose que está en el siguiente github:
+2. Usar el stack para desplegarlo en tu red o pc. Puedes usar el  el docker-compose que está en el siguiente <a href="https://github.com/linux8a/Docker-Cuba/tree/master/Docker%20Docs" title="Title">github</a>
 
-https://github.com/linux8a/Docker-Cuba/tree/master/Docker%20Docs
 
 Te descargas el docker-compose.yml que se ajuste a tus necesidades. Solo tienes que ejecutar este comando:
 

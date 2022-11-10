@@ -6,9 +6,9 @@
 
 Puedes usar la siguiente imagen ```linux8a/docsimagesdocker:v2.0.1```
 
-* Se ha puesto a disposición de la comunidad  el docker-compose en el siguiente github:
+* Se ha puesto a disposición de la comunidad  el docker-compose en el siguiente <a href="https://github.com/linux8a/Docker-Cuba/tree/master/docsimagesdocker_documentacion_imagenes" title="Title">Github</a>.
 
-https://github.com/linux8a/Docker-Cuba/tree/master/docsimagesdocker_documentacion_imagenes
+
 
 Si desea puede ejecutarlo directamente desde desde docker cli:
 

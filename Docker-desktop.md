@@ -14,9 +14,8 @@ Abre PowerShell como administrador y ejecuta:
 
 3. - Instalar wsl_update_x64 
 
- En este enlace se puede encontrar https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi 
+ En este enlace se puede encontrar <a href="https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi" title="Title">wsl update (x64)</a>.
 
- (https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)
 
   4. - Definir predeterminada WSK
 
@@ -28,7 +27,7 @@ Abra PowerShell y ejecute este comando para establecer WSL 2 como versión prede
 
 5. - (Opcional)  Ir a ```C:\Users\USUARIOWIN2\.docker``` y editar el  `daemon.json`, poner esto: 
 
-En la config que me pasaron viene con 8 pero por experiencia y para redes lentas yo el valor de los concurrent downloads lo pongo en 4.
+Si deseas optimizar la descargas en redes lentas bajarle el valor de los concurrent downloads a 1.
 
 ```
 {
