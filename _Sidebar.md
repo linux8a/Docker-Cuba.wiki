@@ -73,7 +73,7 @@
 ---
 
 <details>
-<summary>Notas DevOps></summary>
+<summary>Notas DevOps</summary>
 
 [Ansible](https://github.com/linux8a/Docker-Cuba/wiki/ansible)
 
