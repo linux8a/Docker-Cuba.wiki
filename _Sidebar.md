@@ -38,17 +38,20 @@
 
 [Lista de imagenes y sus tag para usar sin internet (offline).](https://github.com/linux8a/Docker-Cuba/wiki/lista_de_imagenes_offline)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Proxy](https://github.com/linux8a/Docker-Cuba/wiki/proxy)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Usar proxy desde las variables de entorno](https://github.com/linux8a/Docker-Cuba/wiki/proxy_variables_entorno)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Restringir recursos (CPU, RAM)](https://github.com/linux8a/Docker-Cuba/wiki/restringir_recursos)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Uso de profiles en docker-compose](https://github.com/linux8a/Docker-Cuba/wiki/profiles_docker-compose)
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+----
+### Cheat sheet
 
-[](https://github.com/linux8a/Docker-Cuba/wiki/)
+[Docker (Cheat sheet)](https://github.com/linux8a/Docker-Cuba/wiki/docker_cheat_sheet)
+
+[Docker-compose ](https://github.com/linux8a/Docker-Cuba/wiki/)
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
 
