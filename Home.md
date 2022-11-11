@@ -1,6 +1,6 @@
 # Acerca de esta wiki
 
-Bienvenidos a nuestra wiki.!
+Bienvenidos a nuestra wiki.! ( ͡° ͜ʖ ͡°)
 
 
 Esta recopilación de notas y repositorio comenzó como hobby durante la pandemia de Covid-19. El objetivo fue impulsar el uso de docker y docker-compose con los miembros de la comunidad  <a href="https://t.me/dockercuba" title="Title">Docker de cuba</a> en Telegram.
