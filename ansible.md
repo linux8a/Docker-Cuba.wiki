@@ -19,7 +19,7 @@ Instalar en el ámbito del usuario solamente
 
 ```python -m pip install --user ansible```
 
-**Nota:** Si desea puede agregar el plugin paramiko python -m pip install --user paramiko
+**Nota:** Si desea puede agregar el plugin paramiko ```python -m pip install --user paramiko```
 
  #### Instalar globalmente ansible
 
@@ -28,7 +28,7 @@ sudo python get-pip.py
 sudo python -m pip install ansible
 ```
 
-**nota:** Como la documentacion oficial de ansible esta bloqueada para cuba puedes usar el mirror sin necesidad de usar VPN https://devdocs.io/ansible/ 
+**Nota:** Como la documentacion oficial de Ansible esta bloqueada para cuba puedes usar el mirror https://devdocs.io/ansible/ para no tener que usar VPN. 
 
 Referencia: https://docs.ansible.com/ansible/latest/index.html
 
