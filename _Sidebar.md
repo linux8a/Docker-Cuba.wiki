@@ -83,6 +83,11 @@
 
 [Lista de actiones en Github](https://github.com/linux8a/Docker-Cuba/wiki/awesome-actions)
 
+[Libros Gratis DevOps (Ingles)](https://github.com/linux8a/Free-DevOps-Books-1)
+
+[Curso 90 dias DevOps (Ingles)](https://github.com/linux8a/90DaysOfDevOps/)
+
+[Ejercicios Devops (Ingles)](https://github.com/linux8a/devops-exercises/)
 </details>
 
 [](https://github.com/linux8a/Docker-Cuba/wiki/)
