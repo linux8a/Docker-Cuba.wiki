@@ -61,6 +61,8 @@
 
 [Docker-compose (Cheat sheet) ](https://github.com/linux8a/Docker-Cuba/wiki/docker-compose_cheat_cheet)
 
+[Git (Cheat sheet)](https://github.com/linux8a/Docker-Cuba/wiki/git_cheat_sheet)
+
 [Kubectl (Cheat sheet)](https://github.com/linux8a/Docker-Cuba/wiki/kubectl_cheat_sheet)
 
 [Kubectl Command](https://github.com/linux8a/Docker-Cuba/wiki/kubectl_command)
