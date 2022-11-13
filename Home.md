@@ -26,7 +26,7 @@ Puede contactarme  <a href="mailto:linux8a@gmail.com" target="blank"><img align=
 1. **Daemon.json**
     1. [Registros alternativos para docker](https://github.com/linux8a/Docker-Cuba/wiki/Registros-alternativos-para-docker)
     1. [Cambiar la Subnet que usa Docker por defecto](https://github.com/linux8a/Docker-Cuba/wiki/Cambiar-la-Subnet-que-usa-Docker-por-defecto)
-    - [Docker Secret](https://github.com/linux8a/Docker-Cuba/wiki/Docker-Secret)
+    1. [Docker Secret](https://github.com/linux8a/Docker-Cuba/wiki/Docker-Secret)
 1. **Documentación**
     1. [Documentación de Docker Hub sin costo o sin internet.](https://github.com/linux8a/Docker-Cuba/wiki/Documentaci%C3%B3n-de-Docker-sin-costo-o-sin-internet-(Standalone))
     1. [Documentación de las imagenes de Docker sin costo o sin internet.](https://github.com/linux8a/Docker-Cuba/wiki/Documentaci%C3%B3n-de-las-imagenes-de-Docker-sin-costo-o-sin-internet)
