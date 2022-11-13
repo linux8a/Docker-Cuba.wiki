@@ -5,7 +5,7 @@
 <summary>Docker</summary>
 
 1. #### **Docker**
-    1. [Instalar Docker](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker)
+    - [Instalar Docker](https://github.com/linux8a/Docker-Cuba/wiki/instalar_docker)
         1. [Instalar paquetes en tu pc desde proxy](https://github.com/linux8a/Docker-Cuba/wiki/instalar_repo_desde_proxy)
         1. [Usar proxy desde las variables de entorno](https://github.com/linux8a/Docker-Cuba/wiki/proxy_variables_entorno)
         1. [Proxy](https://github.com/linux8a/Docker-Cuba/wiki/proxy)
@@ -13,11 +13,11 @@
         1. [Restringir recursos (CPU, RAM)](https://github.com/linux8a/Docker-Cuba/wiki/restringir_recursos)
         1. [Interactuar como root dentro de un contenedor](https://github.com/linux8a/Docker-Cuba/wiki/interactuar_contenedor_como_root)
         1. [Para hacer que docker escuche desde una ip declarada](https://github.com/linux8a/Docker-Cuba/wiki/Para-hacer-que-docker-escuche-desde-una-ip-declarada)
-    1. **Daemon.json**
+    - **Daemon.json**
         1. [Registros alternativos para docker](https://github.com/linux8a/Docker-Cuba/wiki/Registros-alternativos-para-docker)
         1. [Cambiar la Subnet que usa Docker por defecto](https://github.com/linux8a/Docker-Cuba/wiki/Cambiar-la-Subnet-que-usa-Docker-por-defecto)
-    1. [Docker Secret](https://github.com/linux8a/Docker-Cuba/wiki/Docker-Secret)
-    1. **Documentación**
+    - [Docker Secret](https://github.com/linux8a/Docker-Cuba/wiki/Docker-Secret)
+    - **Documentación**
         1. [Documentación de Docker Hub sin costo o sin internet.](https://github.com/linux8a/Docker-Cuba/wiki/Documentaci%C3%B3n-de-Docker-sin-costo-o-sin-internet-(Standalone))
         1. [Documentación de las imagenes de Docker sin costo o sin internet.](https://github.com/linux8a/Docker-Cuba/wiki/Documentaci%C3%B3n-de-las-imagenes-de-Docker-sin-costo-o-sin-internet)
         1. [Lista de imagenes y sus tag para usar sin internet (offline).](https://github.com/linux8a/Docker-Cuba/wiki/lista_de_imagenes_offline)
