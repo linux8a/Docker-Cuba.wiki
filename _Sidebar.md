@@ -27,7 +27,7 @@
 
 1. #### **Docker-Compose**
     1. [Instalar docker-compose](https://github.com/linux8a/Docker-Cuba/wiki/install_docker-compose)
-        1. [Uso de profiles en docker-compose](https://github.com/linux8a/Docker-Cuba/wiki/profiles_docker-compose)
+    1. [Uso de profiles en docker-compose](https://github.com/linux8a/Docker-Cuba/wiki/profiles_docker-compose)
 
 1. [Docker desktop](https://github.com/linux8a/Docker-Cuba/wiki/Docker-desktop)
 
