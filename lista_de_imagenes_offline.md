@@ -1,4 +1,4 @@
-## Lista de imagenes y sus tag para usar sin internet (offline).
+# Lista de imagenes y sus tag para usar sin internet (offline).
 
 **¿Cómo?**
 
@@ -6,7 +6,7 @@ Puedes usar este recurso <a href=" https://github.com/linux8a/Lista_imagenes/tre
 
 Este readme es un archivo de texto sin formato creado con el lenguaje Markdown.
 
-# Lista de imagenes docker con sus tags
+## Lista de imagenes docker con sus tags
 Actualizado: Mon 23 Jan 2023 02:00:01 AM CET
 ## centos
 <details>
