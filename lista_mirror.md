@@ -2,6 +2,7 @@
 
 ```
 https://docker.uclv.cu
+https://ghcr-io.uclv.cu
 https://registry.docker-cn.com
 https://rw21enj1.mirror.aliyuncs.com
 https://dockerhub.azk8s.cn
