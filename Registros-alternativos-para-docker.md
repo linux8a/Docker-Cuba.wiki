@@ -19,6 +19,7 @@ Editar ```/etc/docker/daemon.json```
 {
     "registry-mirrors": [
     "https://docker.uclv.cu",
+    "https://registry.docker.ir",
     "https://rw21enj1.mirror.aliyuncs.com",
     "https://dockerhub.azk8s.cn",
     "https://reg-mirror.qiniu.com",
