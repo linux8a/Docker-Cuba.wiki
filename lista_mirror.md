@@ -4,6 +4,8 @@
 https://docker.uclv.cu
 https://ghcr-io.uclv.cu
 https://registry.docker-cn.com
+https://daocloud.io
+https://mirror.gcr.io
 https://rw21enj1.mirror.aliyuncs.com
 https://dockerhub.azk8s.cn
 https://reg-mirror.qiniu.com
